@@ -1,0 +1,2 @@
+# agendamanaus.
+class
